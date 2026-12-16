@@ -1,11 +1,11 @@
 <!-- Banner de Topo -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Matheus%20Keizo%20Hangui&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Java%20%26%20Web%20%7C%20CRM%20%26%20Data&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=38BDF8&center=true&vCenter=true&width=700&height=60&lines=Matheus+Keizo+Hangui" alt="Matheus Keizo Hangui" />
 </div>
 
 <!-- Texto Dinâmico -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Front-end+%26+Back-end);Especialidade+em+Java+(Spring+Boot)+e+Arquitetura+Web;Background+em+CRM%2C+Automa%C3%A7%C3%A3o+e+An%C3%A1lise+de+Dados;Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+%40+FIAP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Front-end+%26+Back-end);Especialidade+em+Java+(Spring+Boot)+e+Arquitetura+Web;Background+em+CRM%2C+Automa%C3%A7%C3%A3o+e+An%C3%A1lise+de+Dados;Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+%40+FIAP" alt="Typing SVG" />
 </div>
 
 <br/>
