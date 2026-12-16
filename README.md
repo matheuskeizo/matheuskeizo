@@ -11,14 +11,14 @@
 <br/>
 
 ### 👨‍💻 Sobre mim
-**Desenvolvedor Full Stack** com domínio ponta a ponta — da construção de interfaces responsivas no **Front-end** ao desenvolvimento de APIs, regras de negócio e microsserviços no **Back-end com Java**. 
+**Desenvolvedor Full Stack** com domínio da construção de interfaces responsivas no **Front-end** ao desenvolvimento de APIs, regras de negócio e microsserviços no **Back-end com Java**. 
 
 Trago também experiência prática na área de **CRM e Dados**, unindo visão analítica e foco em produto para desenvolver sistemas orientados à conversão, automação e experiência do usuário.
 
 - 💻 **Back-end:** Desenvolvimento de APIs REST, microsserviços e integrações com **Java (Spring Boot)** e bancos relacionais (**SQL**).
 - 🎨 **Front-end & Mobile:** Criação de aplicações web dinâmicas (**JavaScript, HTML5, CSS3**) e interfaces mobile (**Flutter**).
-- 📊 **Diferencial em CRM & Dados:** Experiência real com plataformas de CRM (**Braze**), segmentação de bases, automação de fluxos e análise de métricas (**SQL, Power BI**).
-- 🎓 Graduando em **Sistemas de Informação na FIAP**.
+- 📊 **CRM & Dados:** Experiência real com plataformas de CRM (**Braze**) estudos e conhecimento em SALESFORCE, segmentação de bases, automação de fluxos e análise de métricas, analise de crm, data base, strategy, marketing, client relations (**SQL, Power BI**).
+- 🎓 Graduando em **Sistemas de Informação na FIAP (2027)**.
 
 ---
 
@@ -44,19 +44,6 @@ Trago também experiência prática na área de **CRM e Dados**, unindo visão a
   <img src="https://img.shields.io/badge/SQL_Analytics-003B57?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</div>
-
----
-
-### 📈 Estatísticas no GitHub
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU-USUARIO&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
