@@ -1,6 +1,6 @@
 <!-- Banner de Topo -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=38BDF8&center=true&vCenter=true&width=700&height=60&lines=Matheus+Keizo+Hangui" alt="Matheus Keizo Hangui" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=38BDF8&center=true&vCenter=true&width=700&height=60&lines=Matheus+Keizo+Shimomoto+Hangui" alt="Matheus Keizo Shimomoto Hangui" />
 </div>
 
 <!-- Texto Dinâmico -->
