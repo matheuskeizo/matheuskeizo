@@ -5,7 +5,7 @@
 
 <!-- Texto Dinâmico -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+CRM;Especialidade+em+Java+(Spring+Boot)+e+Arquitetura+Web;Background+em+CRM%2C+Automa%C3%A7%C3%A3o+e+An%C3%A1lise+de+Dados;Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+%40+FIAP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+&+CRM Analyst;Especialidade+em+Java+(Spring+Boot)+e+Arquitetura+Web;Background+em+CRM%2C+Automa%C3%A7%C3%A3o+e+An%C3%A1lise+de+Dados;Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+%40+FIAP" alt="Typing SVG" />
 </div>
 
 <br/>
