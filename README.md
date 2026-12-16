@@ -15,14 +15,14 @@
 
 Trago também experiência prática na área de **CRM e Dados**, unindo visão analítica e foco em produto para desenvolver sistemas orientados à conversão, automação e experiência do usuário.
 
-- 💻 **Back-end:** Desenvolvimento de APIs REST, microsserviços e integrações com **Java (Spring Boot)** e bancos relacionais (**SQL**).
-- 🎨 **Front-end & Mobile:** Criação de aplicações web dinâmicas (**JavaScript, HTML5, CSS3**) e interfaces mobile (**Flutter**).
-- 📊 **CRM & Dados:** Experiência real com plataformas de CRM (**Braze**) estudos e conhecimento em SALESFORCE, segmentação de bases, automação de fluxos e análise de métricas, analise de crm, data base, strategy, marketing, client relations (**SQL, Power BI**).
+- **Back-end:** Desenvolvimento de APIs REST, microsserviços e integrações com **Java (Spring Boot)** e bancos relacionais (**SQL**).
+- **Front-end & Mobile:** Criação de aplicações web dinâmicas (**JavaScript, HTML5, CSS3**) e interfaces mobile (**Flutter**).
+- **CRM & Dados:** Experiência real com plataformas de CRM (**Braze**) estudos e conhecimento em SALESFORCE, segmentação de bases, automação de fluxos e análise de métricas, analise de crm, data base, strategy, marketing, client relations (**SQL, Power BI**).
 - 🎓 Graduando em **Sistemas de Informação na FIAP (2027)**.
 
 ---
 
-### 🛠️ Stack Tecnológica
+### Stack Tecnológica
 
 **Back-end & Bancos de Dados**
 <div align="left">
