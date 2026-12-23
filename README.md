@@ -51,7 +51,7 @@ Trago também experiência prática na área de **CRM e Dados**, unindo visão a
 ### 📫 Contato
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
+  <a href="https://www.linkedin.com/in/matheus-hangui" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
   </a>
 </div>
